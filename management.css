@@ -1,0 +1,172 @@
+html {
+    font-size: 16px;
+    padding: 0%;
+
+}
+
+a {
+    text-decoration: none;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+}
+
+#top-bar {}
+
+#top-bar-row {
+    background: linear-gradient(to right, #05022C, #0B4C51, #093C79);
+
+
+
+    align-items: center;
+    padding: 15px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+
+}
+
+#top-bar-row-ul {
+    padding: 0%;
+    margin: 0%;
+}
+
+
+#anchor-text {
+    color: white;
+    /* border: white 1px solid; */
+
+}
+
+#nav-bar-top {
+    padding: 0%;
+}
+
+#college-banner {
+    padding: 0%;
+}
+
+.nav-item {
+    background: linear-gradient(to top, #132C4B, #5D7F9A);
+    list-style: none;
+
+
+}
+
+.nav-bar-bgcolor {
+    background: linear-gradient(to top, #132C4B, #5D7F9A);
+}
+
+.mkce-banner-1-div {
+    padding: 0px !important;
+    margin: 0px;
+}
+
+.mkce-banner-1-img {}
+
+.mkce-banner-1-text-container {
+    top: 43%;
+    left: 33%;
+    padding: 5px;
+}
+
+.banner-1-textbox-1 {
+    background: red;
+    color: white;
+    font-size: 2rem;
+    font-weight: 800;
+    padding: 5px;
+
+}
+
+.banner-1-textbox-2 {
+    color: white;
+}
+
+
+
+#banner-mkce-1-breadcrum-a {
+    color: yellow;
+    text-decoration: none;
+    font-size: 1.4rem;
+}
+
+#banner-mkce-1-breadcrum-li {
+    color: white;
+    font-size: 1.4rem;
+}
+
+#Content-div-container {
+
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+
+}
+
+#Content-div-container-heading {
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+
+    width: 40rem;
+}
+
+.loader {
+    height: 4px;
+    width: 130px;
+    --c: no-repeat linear-gradient(#ffffff 0);
+    background: var(--c), var(--c), #06A3DA;
+    background-size: 60% 100%;
+    animation: l16 3s infinite;
+}
+
+@keyframes l16 {
+    0% {
+        background-position: -150% 0, -150% 0
+    }
+
+    66% {
+        background-position: 250% 0, -150% 0
+    }
+
+    100% {
+        background-position: 250% 0, 250% 0
+    }
+}
+
+
+.chairman-div {
+
+    padding-right: 1rem;
+    padding-bottom: 2rem;
+    display: inline-block !important;
+
+}
+
+.bottom-box {
+    background: #091E3E;
+    padding: 25px;
+    color: white;
+    line-height: 2rem;
+}
+
+
+#footer-container {
+    margin: 0%;
+    padding: 0%;
+}
+
+#footer-bg {
+    background: linear-gradient(to right, #05022C, #0B4C51, #093C79);
+    padding: 25px;
+    margin: 0%;
+}
+
+#footer {
+    color: white;
+    text-align: left;
+}
